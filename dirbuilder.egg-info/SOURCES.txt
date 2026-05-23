@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+dirbuilder/__init__.py
+dirbuilder/cli.py
+dirbuilder.egg-info/PKG-INFO
+dirbuilder.egg-info/SOURCES.txt
+dirbuilder.egg-info/dependency_links.txt
+dirbuilder.egg-info/entry_points.txt
+dirbuilder.egg-info/top_level.txt

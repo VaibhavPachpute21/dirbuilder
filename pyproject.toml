@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dirbuilder"
+version = "0.1.1"
+description = "A simple CLI tool to print and save your project directory structure"
+readme = "README.md"
+requires-python = ">=3.6"
+license = { text = "MIT" }
+keywords = ["cli", "directory", "tree", "structure", "project"]
+
+[project.scripts]
+dirbuilder = "dirbuilder.cli:main"

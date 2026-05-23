@@ -1,0 +1,2 @@
+[console_scripts]
+dirbuilder = dirbuilder.cli:main
